@@ -1,0 +1,26 @@
+input:
+  type: FIXED_WIDTH
+  path: sample-data/input.fixed
+  columnWidths: [10, 20, 8]
+  columnNames: ["firstName", "lastName", "birthDate"]
+
+queue:
+  size: 1000
+
+sinks:
+  rest:
+    enabled: true
+    rateLimit: 50
+  grpc:
+    enabled: true
+    rateLimit: 200
+  mq:
+    enabled: true
+    rateLimit: 500
+  db:
+    enabled: true
+    rateLimit: 1000
+  elasticsearch:
+    enabled: true
+    rateLimit: 300
+

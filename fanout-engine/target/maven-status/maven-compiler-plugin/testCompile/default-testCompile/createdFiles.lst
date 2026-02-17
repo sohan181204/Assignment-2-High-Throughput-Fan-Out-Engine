@@ -1,0 +1,5 @@
+com/example/fanout/RetryExecutorTest.class
+com/example/fanout/CsvRecordReaderTest.class
+com/example/fanout/TransformerTest.class
+com/example/fanout/OrchestratorIntegrationTest$1.class
+com/example/fanout/OrchestratorIntegrationTest.class

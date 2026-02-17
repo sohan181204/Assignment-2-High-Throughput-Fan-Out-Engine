@@ -1,0 +1,24 @@
+input:
+  type: JSONL
+  path: sample-data/input.jsonl
+
+queue:
+  size: 1000
+
+sinks:
+  rest:
+    enabled: true
+    rateLimit: 50
+  grpc:
+    enabled: true
+    rateLimit: 200
+  mq:
+    enabled: true
+    rateLimit: 500
+  db:
+    enabled: true
+    rateLimit: 1000
+  elasticsearch:
+    enabled: true
+    rateLimit: 300
+

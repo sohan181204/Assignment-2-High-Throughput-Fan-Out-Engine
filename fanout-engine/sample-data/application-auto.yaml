@@ -1,0 +1,25 @@
+# Auto-detection example - type can be AUTO or omitted
+input:
+  type: AUTO
+  path: sample-data/input.jsonl
+
+queue:
+  size: 1000
+
+sinks:
+  rest:
+    enabled: false
+    rateLimit: 50
+  grpc:
+    enabled: false
+    rateLimit: 200
+  mq:
+    enabled: false
+    rateLimit: 500
+  db:
+    enabled: false
+    rateLimit: 1000
+  elasticsearch:
+    enabled: false
+    rateLimit: 300
+

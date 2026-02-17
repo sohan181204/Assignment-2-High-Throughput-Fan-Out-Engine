@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  fanout-engine:
+    build: .
+    container_name: fanout-engine
+    volumes:
+      - ./sample-data:/app/sample-data
+      - ./dlq:/app/dlq
+      - ./application.yaml:/app/application.yaml
